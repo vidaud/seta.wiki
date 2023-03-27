@@ -1,5 +1,5 @@
 
-## SETA dev - GitHub OAuth App
+## Create GitHub OAuth App for Seta development
 Login into your GitHub account and visit [GitHub Developers page](https://github.com/settings/developers).
 
 Follow instructions at [Creating an OAuth App](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app) with the these entries for your new Seta app for development:
